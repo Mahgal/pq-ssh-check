@@ -1,0 +1,6 @@
+OpenSSH_10.2p1, OpenSSL 3.5.0 8 Apr 2025
+debug1: Connecting to pq.example.com [203.0.113.10] port 22.
+debug1: Connection established.
+debug1: kex: algorithm: mlkem768x25519-sha256
+debug1: kex: host key algorithm: ssh-ed25519
+debug1: Authentication succeeded (publickey).

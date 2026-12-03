@@ -1,0 +1,16 @@
+pq-ssh-check  4 host dump(s)
+Source                     Verdict                First / negotiated kex
+------------------------------------------------------------------------------
+legacy-server.txt          CLASSICAL-ONLY         curve25519-sha256
+    -> no PQ kex offered: upgrade OpenSSH or check KexAlgorithms has not disabled it
+modern-client.txt          PQ-FIRST               mlkem768x25519-sha256
+    PQ offered: mlkem768x25519-sha256, sntrup761x25519-sha512@openssh.com
+    -> post-quantum kex is offered first
+silenced-host.txt          CLASSICAL-ONLY         curve25519-sha256
+    warning silenced (WarnWeakCrypto no-pq-kex)
+    -> no PQ kex offered: upgrade OpenSSH or check KexAlgorithms has not disabled it; WarnWeakCrypto no-pq-kex is silencing the warning for this host
+live-negotiated.log        PQ-NEGOTIATED          mlkem768x25519-sha256
+    OpenSSH 10.2
+    -> live connection used a post-quantum kex
+
+2 host(s) are classical-only: recorded traffic can be decrypted later. Fix those first.

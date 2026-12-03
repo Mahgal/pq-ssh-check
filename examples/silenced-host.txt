@@ -1,0 +1,5 @@
+Host silenced.example.com
+    HostName silenced.example.com
+    User admin
+    KexAlgorithms curve25519-sha256,ecdh-sha2-nistp256
+    WarnWeakCrypto no-pq-kex
